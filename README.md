@@ -8,6 +8,7 @@
   <a href="https://wishzz.com"><img alt="wishzz.com" src="https://img.shields.io/badge/wishzz.com-DD8556?style=for-the-badge"></a>
   <a href="https://demo.wishzz.com"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-26292D?style=for-the-badge"></a>
 </p>
+
 ---
  
 We design and install home automation: lighting, shutters, climate and more, working together and responding to the people who live there, so nobody has to press anything.
